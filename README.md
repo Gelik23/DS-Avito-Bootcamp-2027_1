@@ -66,8 +66,8 @@ python3 src/prepare.py
 python3 src/features.py
 python3 src/features_extra.py
 python3 src/features_repeat.py
-python3 src/train.py valid 1000
-python3 src/train.py full 1000
+python3 src/train.py valid 900
+python3 src/train.py full 900
 python3 pack_submission.py submission.csv --candidates data/test.csv.gz --output submission-top10-new.txt
 ```
 
