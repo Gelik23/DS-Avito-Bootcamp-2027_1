@@ -1,0 +1,12 @@
+day 3: contact train 38293, valid 11690, best trees 32
+day 3: baseline 0.28296252
+day 3: expected gain 0.28265155
+day 3: mix weight 0.1 -> 0.28299864
+day 3: mix weight 0.25 -> 0.28379725
+day 3: mix weight 0.5 -> 0.28382806
+day 4: contact train 49983, valid 12663, best trees 22
+day 4: baseline 0.29190225
+day 4: expected gain 0.28900959
+day 4: mix weight 0.1 -> 0.29141996
+day 4: mix weight 0.25 -> 0.29074120
+day 4: mix weight 0.5 -> 0.28982563

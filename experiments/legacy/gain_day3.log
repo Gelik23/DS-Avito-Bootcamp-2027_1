@@ -1,0 +1,5 @@
+day 3: baseline 0.28296252
+day 3: regression trees 76, alone 0.27946247
+day 3: regression mix 0.1 -> 0.28377298
+day 3: regression mix 0.25 -> 0.28442488
+day 3: regression mix 0.5 -> 0.28285460

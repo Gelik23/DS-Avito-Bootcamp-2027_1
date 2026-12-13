@@ -1,0 +1,32 @@
+{
+  "3": {
+    "current": 0.3007004474193115,
+    "rare_exact_query_match_0.03": 0.3011299027452131,
+    "rare_exact_query_match_0.06": 0.3009577606221879,
+    "rare_exact_query_match_0.1": 0.3013545270588153,
+    "rare_prefix_query_match_0.03": 0.3012295842279164,
+    "rare_prefix_query_match_0.06": 0.300949944934183,
+    "rare_prefix_query_match_0.1": 0.30110939821681576,
+    "common_exact_query_match_0.03": 0.3009599769188965,
+    "common_exact_query_match_0.06": 0.30109839064627647,
+    "common_exact_query_match_0.1": 0.3011688528982162,
+    "common_prefix_query_match_0.03": 0.3010026145482748,
+    "common_prefix_query_match_0.06": 0.30091586590672,
+    "common_prefix_query_match_0.1": 0.30102224120448473
+  },
+  "4": {
+    "current": 0.3118120836730534,
+    "rare_exact_query_match_0.03": 0.31237299311758165,
+    "rare_exact_query_match_0.06": 0.3120838014520593,
+    "rare_exact_query_match_0.1": 0.31189709040162034,
+    "rare_prefix_query_match_0.03": 0.312433713100681,
+    "rare_prefix_query_match_0.06": 0.31226646000661834,
+    "rare_prefix_query_match_0.1": 0.3122221007124527,
+    "common_exact_query_match_0.03": 0.3121114994029523,
+    "common_exact_query_match_0.06": 0.3116609071192279,
+    "common_exact_query_match_0.1": 0.31135606869685317,
+    "common_prefix_query_match_0.03": 0.31212934381850527,
+    "common_prefix_query_match_0.06": 0.3117713283784214,
+    "common_prefix_query_match_0.1": 0.31129118000996103
+  }
+}

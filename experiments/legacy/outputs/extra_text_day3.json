@@ -1,0 +1,10 @@
+{
+  "unweighted": {
+    "ndcg": 0.2824997317239632,
+    "best_iteration": 75
+  },
+  "contact_weighted": {
+    "ndcg": 0.28253262489767006,
+    "best_iteration": 82
+  }
+}

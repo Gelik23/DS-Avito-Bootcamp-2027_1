@@ -1,0 +1,215 @@
+{
+  "incumbent": 0.28889376515110277,
+  "models": {
+    "unweighted": {
+      "best_logloss_iteration": 96,
+      "trials": {
+        "60": {
+          "alone": 0.2803313373380129,
+          "incumbent_mix_0.1": 0.28832011240052186,
+          "incumbent_mix_0.25": 0.28730706730260647,
+          "incumbent_mix_0.4": 0.28683717950178617
+        },
+        "90": {
+          "alone": 0.28311832615966676,
+          "incumbent_mix_0.1": 0.2881011244158471,
+          "incumbent_mix_0.25": 0.2885358125586257,
+          "incumbent_mix_0.4": 0.287050283829829
+        },
+        "96": {
+          "alone": 0.2839835733316723,
+          "incumbent_mix_0.1": 0.2883628088651052,
+          "incumbent_mix_0.25": 0.28857822015158835,
+          "incumbent_mix_0.4": 0.28709647614362044
+        }
+      },
+      "top_features": [
+        [
+          "location_id",
+          132351.09837150574
+        ],
+        [
+          "search_size",
+          69004.92126846313
+        ],
+        [
+          "pctr_rank_pct",
+          32501.925968170166
+        ],
+        [
+          "category",
+          29189.637502670288
+        ],
+        [
+          "pctr",
+          28748.74432373047
+        ],
+        [
+          "pctr_over_median",
+          13247.97897720337
+        ],
+        [
+          "user_known",
+          11845.56883430481
+        ],
+        [
+          "char3_title_coverage",
+          9764.813611984253
+        ],
+        [
+          "price_vs_user_logcat_median_7d",
+          5946.669401168823
+        ],
+        [
+          "user_item_hours_since_view",
+          5651.199680328369
+        ],
+        [
+          "user_views_7d",
+          3613.958106994629
+        ],
+        [
+          "pctr_group_max",
+          3491.541732788086
+        ],
+        [
+          "item_age_days_group_median",
+          3161.345983505249
+        ],
+        [
+          "pctr_group_median",
+          2899.080146789551
+        ],
+        [
+          "user_item_views_7d",
+          2651.5851821899414
+        ],
+        [
+          "query_len",
+          2357.6280937194824
+        ],
+        [
+          "tfidf_char_cosine",
+          2339.6922969818115
+        ],
+        [
+          "price_group_max",
+          2188.2227115631104
+        ],
+        [
+          "title_coverage",
+          2186.6297874450684
+        ],
+        [
+          "user_logcat_views_7d",
+          1476.6021995544434
+        ]
+      ]
+    },
+    "contact_weighted": {
+      "best_logloss_iteration": 93,
+      "trials": {
+        "60": {
+          "alone": 0.2811422513776714,
+          "incumbent_mix_0.1": 0.28806895223088985,
+          "incumbent_mix_0.25": 0.2866724175749004,
+          "incumbent_mix_0.4": 0.2852329740576026
+        },
+        "90": {
+          "alone": 0.28279328758750844,
+          "incumbent_mix_0.1": 0.2882173275490593,
+          "incumbent_mix_0.25": 0.2876571968254068,
+          "incumbent_mix_0.4": 0.28622032903907735
+        },
+        "93": {
+          "alone": 0.2836508226344889,
+          "incumbent_mix_0.1": 0.28809645661715183,
+          "incumbent_mix_0.25": 0.2875929888575042,
+          "incumbent_mix_0.4": 0.28642270244012685
+        }
+      },
+      "top_features": [
+        [
+          "location_id",
+          141627.9072113037
+        ],
+        [
+          "search_size",
+          74210.57645988464
+        ],
+        [
+          "pctr_rank_pct",
+          31697.94757461548
+        ],
+        [
+          "category",
+          30974.729120254517
+        ],
+        [
+          "pctr",
+          30091.538906097412
+        ],
+        [
+          "pctr_over_median",
+          17763.13021659851
+        ],
+        [
+          "user_known",
+          13870.172863006592
+        ],
+        [
+          "char3_title_coverage",
+          11405.848690032959
+        ],
+        [
+          "price_vs_user_logcat_median_7d",
+          6567.984071731567
+        ],
+        [
+          "user_item_hours_since_view",
+          6464.34171295166
+        ],
+        [
+          "pctr_group_max",
+          3736.488109588623
+        ],
+        [
+          "user_views_7d",
+          3723.5365829467773
+        ],
+        [
+          "price_group_max",
+          3594.881908416748
+        ],
+        [
+          "user_item_views_7d",
+          3577.8278427124023
+        ],
+        [
+          "query_len",
+          2897.025926589966
+        ],
+        [
+          "item_age_days_group_median",
+          2778.3684978485107
+        ],
+        [
+          "pctr_group_median",
+          2692.7669925689697
+        ],
+        [
+          "tfidf_char_cosine",
+          2665.955726623535
+        ],
+        [
+          "title_coverage",
+          1983.5057182312012
+        ],
+        [
+          "user_logcat_views_7d",
+          1669.8912887573242
+        ]
+      ]
+    }
+  }
+}

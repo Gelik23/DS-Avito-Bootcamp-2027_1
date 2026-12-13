@@ -1,0 +1,44 @@
+{
+  "3": {
+    "searches": 18301,
+    "rows_with_history_clock": 389719,
+    "searches_in_linked_components": 8260,
+    "linked_fraction": 0.45134145675099724,
+    "cross_query_link_rows": 15765,
+    "cross_query_searches": 3591,
+    "cross_query_link_rows_same_user_views": 15757,
+    "cross_query_link_rows_same_location": 13963,
+    "components_with_two_or_more_queries": 585,
+    "searches_in_multi_query_components": 4451,
+    "searches_in_components_with_diverse_user_views": 5,
+    "largest_component_searches": 111,
+    "component_size_quantiles_for_linked": {
+      "0.25": 4.0,
+      "0.5": 8.0,
+      "0.75": 15.0,
+      "0.9": 28.0,
+      "0.99": 111.0
+    }
+  },
+  "4": {
+    "searches": 19084,
+    "rows_with_history_clock": 406391,
+    "searches_in_linked_components": 8729,
+    "linked_fraction": 0.45739886816181097,
+    "cross_query_link_rows": 18147,
+    "cross_query_searches": 3682,
+    "cross_query_link_rows_same_user_views": 18147,
+    "cross_query_link_rows_same_location": 15568,
+    "components_with_two_or_more_queries": 589,
+    "searches_in_multi_query_components": 4545,
+    "searches_in_components_with_diverse_user_views": 0,
+    "largest_component_searches": 92,
+    "component_size_quantiles_for_linked": {
+      "0.25": 4.0,
+      "0.5": 8.0,
+      "0.75": 17.0,
+      "0.9": 34.0,
+      "0.99": 92.0
+    }
+  }
+}

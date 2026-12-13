@@ -1,0 +1,96 @@
+{
+  "3": {
+    "baseline": 0.2909421713959433,
+    "0.001": {
+      "later_view_rows": 2678,
+      "matched_views": 0,
+      "flagged_rows": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "score_0.25": 0.2909421713959433,
+      "score_0.5": 0.2909421713959433,
+      "score_1.0": 0.2909421713959433,
+      "score_2.0": 0.2909421713959433
+    },
+    "0.005": {
+      "later_view_rows": 2678,
+      "matched_views": 0,
+      "flagged_rows": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "score_0.25": 0.2909421713959433,
+      "score_0.5": 0.2909421713959433,
+      "score_1.0": 0.2909421713959433,
+      "score_2.0": 0.2909421713959433
+    },
+    "0.01": {
+      "later_view_rows": 2678,
+      "matched_views": 0,
+      "flagged_rows": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "score_0.25": 0.2909421713959433,
+      "score_0.5": 0.2909421713959433,
+      "score_1.0": 0.2909421713959433,
+      "score_2.0": 0.2909421713959433
+    },
+    "0.05": {
+      "later_view_rows": 2678,
+      "matched_views": 34,
+      "flagged_rows": 9,
+      "positives": 2,
+      "precision": 0.2222222222222222,
+      "score_0.25": 0.2909421713959433,
+      "score_0.5": 0.2909421713959433,
+      "score_1.0": 0.2909421713959433,
+      "score_2.0": 0.2909421713959433
+    }
+  },
+  "4": {
+    "baseline": 0.2963946032203956,
+    "0.001": {
+      "later_view_rows": 3029,
+      "matched_views": 1,
+      "flagged_rows": 1,
+      "positives": 0,
+      "precision": 0.0,
+      "score_0.25": 0.2963946032203956,
+      "score_0.5": 0.2963946032203956,
+      "score_1.0": 0.2963946032203956,
+      "score_2.0": 0.2963946032203956
+    },
+    "0.005": {
+      "later_view_rows": 3029,
+      "matched_views": 4,
+      "flagged_rows": 2,
+      "positives": 0,
+      "precision": 0.0,
+      "score_0.25": 0.2963946032203956,
+      "score_0.5": 0.2963946032203956,
+      "score_1.0": 0.2963946032203956,
+      "score_2.0": 0.2963946032203956
+    },
+    "0.01": {
+      "later_view_rows": 3029,
+      "matched_views": 5,
+      "flagged_rows": 3,
+      "positives": 0,
+      "precision": 0.0,
+      "score_0.25": 0.2963946032203956,
+      "score_0.5": 0.2963946032203956,
+      "score_1.0": 0.2963946032203956,
+      "score_2.0": 0.2963946032203956
+    },
+    "0.05": {
+      "later_view_rows": 3029,
+      "matched_views": 6,
+      "flagged_rows": 4,
+      "positives": 0,
+      "precision": 0.0,
+      "score_0.25": 0.2963946032203956,
+      "score_0.5": 0.2963946032203956,
+      "score_1.0": 0.2963946032203956,
+      "score_2.0": 0.2963946032203956
+    }
+  }
+}

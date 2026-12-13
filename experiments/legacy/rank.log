@@ -1,0 +1,9 @@
+active train: 837,898 rows / 24,895 searches
+active valid: 214,698 rows / 6,397 searches
+Training until validation scores don't improve for 80 rounds
+[50]	valid_0's ndcg@10: 0.282046
+[100]	valid_0's ndcg@10: 0.282492
+[150]	valid_0's ndcg@10: 0.281096
+Early stopping, best iteration is:
+[93]	valid_0's ndcg@10: 0.28426
+{'ranker': 0.2842603746014851, 'click': 0.2872560388170667, 'blend_0.25': 0.28986192130953703, 'blend_0.5': 0.2893711178751858, 'blend_0.75': 0.28716001012945064}

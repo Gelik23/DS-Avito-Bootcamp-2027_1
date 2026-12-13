@@ -1,0 +1,5 @@
+numpy
+pandas
+polars>=1.0
+pyarrow
+lightgbm>=4.0

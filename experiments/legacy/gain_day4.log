@@ -1,0 +1,9 @@
+day 4: baseline 0.29190225
+day 4: regression trees 119, alone 0.28670489
+day 4: regression mix 0.1 -> 0.29168402
+day 4: regression mix 0.25 -> 0.29221402
+day 4: regression mix 0.5 -> 0.29066571
+day 4: poisson trees 174, alone 0.28773679
+day 4: poisson mix 0.1 -> 0.29121986
+day 4: poisson mix 0.25 -> 0.29125032
+day 4: poisson mix 0.5 -> 0.28997235

@@ -1,0 +1,9 @@
+{
+  "unweighted": 0.2812094106986558,
+  "weighted": 0.28131884066990637,
+  "unweighted_rank_mix": 0.28187796176823915,
+  "weighted_rank_mix": 0.2816246877095883,
+  "three_way": 0.28232993600813355,
+  "unweighted_weighted": 0.28163608262165274,
+  "best_iteration": 75
+}

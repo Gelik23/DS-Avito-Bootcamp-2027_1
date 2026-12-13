@@ -1,0 +1,11 @@
+{
+  "weighted": {
+    "ndcg": 0.2881843460901658,
+    "best_iteration": 112
+  },
+  "unweighted": {
+    "ndcg": 0.2867059047864106,
+    "best_iteration": 166
+  },
+  "three_way": 0.2901836934611486
+}

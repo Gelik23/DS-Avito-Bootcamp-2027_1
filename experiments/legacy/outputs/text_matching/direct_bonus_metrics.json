@@ -1,0 +1,16 @@
+{
+  "3": {
+    "active_searches": 5938,
+    "baseline_ndcg": 0.2888937643335487,
+    "bigram_bonus_ndcg": 0.28945174648547684,
+    "uplift": 0.0005579821519281898,
+    "paired_standard_error": 0.0004914110251736405
+  },
+  "4": {
+    "active_searches": 6397,
+    "baseline_ndcg": 0.29471511117694393,
+    "bigram_bonus_ndcg": 0.2953014681936661,
+    "uplift": 0.0005863570167221713,
+    "paired_standard_error": 0.0004924056607821892
+  }
+}

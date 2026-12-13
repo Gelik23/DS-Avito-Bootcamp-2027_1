@@ -1,0 +1,6 @@
+START unweighted
+unweighted best_iteration 201 ndcg 0.28803262716711736
+START weight2
+weight2 best_iteration 131 ndcg 0.2878316272938111
+START regression
+regression best_iteration 134 ndcg 0.2866533126194253

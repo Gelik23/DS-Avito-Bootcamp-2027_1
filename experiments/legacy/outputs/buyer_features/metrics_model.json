@@ -1,0 +1,54 @@
+{
+  "model": {
+    "3": {
+      "baseline_ensemble": 0.2909421713959433,
+      "control": {
+        "alone": 0.2844724422339702,
+        "blend_0.1": 0.29072596553530666,
+        "blend_0.25": 0.28970342300136714
+      },
+      "buyer_features": {
+        "alone": 0.28433788349886147,
+        "blend_0.1": 0.2902412447517094,
+        "blend_0.25": 0.28986241340439745,
+        "new_feature_split_counts": {
+          "buyer_price_gap_abs": 18,
+          "buyer_price_gap_below": 31,
+          "buyer_price_gap_above": 4,
+          "buyer_price_fit": 14,
+          "buyer_price_rank_distance": 81,
+          "buyer_category_focus": 5,
+          "buyer_category_recency_log": 3,
+          "buyer_item_recency_log": 5,
+          "buyer_interest_strength": 47,
+          "buyer_price_fit_strength": 16
+        }
+      }
+    },
+    "4": {
+      "baseline_ensemble": 0.2963946032203956,
+      "control": {
+        "alone": 0.28868441236762116,
+        "blend_0.1": 0.29652711918312036,
+        "blend_0.25": 0.295108735221407
+      },
+      "buyer_features": {
+        "alone": 0.2884801065194343,
+        "blend_0.1": 0.29650449976487636,
+        "blend_0.25": 0.2961425440646227,
+        "new_feature_split_counts": {
+          "buyer_price_gap_abs": 23,
+          "buyer_price_gap_below": 25,
+          "buyer_price_gap_above": 7,
+          "buyer_price_fit": 10,
+          "buyer_price_rank_distance": 84,
+          "buyer_category_focus": 5,
+          "buyer_category_recency_log": 4,
+          "buyer_item_recency_log": 9,
+          "buyer_interest_strength": 38,
+          "buyer_price_fit_strength": 18
+        }
+      }
+    }
+  }
+}

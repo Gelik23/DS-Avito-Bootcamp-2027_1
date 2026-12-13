@@ -1,0 +1,4 @@
+day 4, leaves 63, weighted: trees 108, NDCG 0.28749643
+day 4, leaves 63, unweighted: trees 95, NDCG 0.28605947
+day 4, leaves 63, three-way NDCG 0.28965295
+day 4, leaves 63, with regression 0.28968338

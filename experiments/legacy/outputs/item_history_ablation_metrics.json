@@ -1,0 +1,32 @@
+{
+  "3": {
+    "current": 0.28945174728291834,
+    "control_standalone": 0.2809827812289068,
+    "history_standalone": 0.2809873063902963,
+    "control_blend": 0.2887547378391025,
+    "history_blend": 0.2887547378391025,
+    "history_splits": {
+      "hist_impressions": 0,
+      "hist_clicks": 0,
+      "hist_contacts": 0,
+      "hist_expected_clicks": 0,
+      "hist_click_rate": 0,
+      "hist_click_residual": 0
+    }
+  },
+  "4": {
+    "current": 0.29530146902809523,
+    "control_standalone": 0.2860441868064225,
+    "history_standalone": 0.2860441868064225,
+    "control_blend": 0.295184432396863,
+    "history_blend": 0.295184432396863,
+    "history_splits": {
+      "hist_impressions": 0,
+      "hist_clicks": 0,
+      "hist_contacts": 0,
+      "hist_expected_clicks": 0,
+      "hist_click_rate": 0,
+      "hist_click_residual": 0
+    }
+  }
+}

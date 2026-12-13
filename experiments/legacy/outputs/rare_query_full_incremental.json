@@ -1,0 +1,20 @@
+{
+  "3": {
+    "current": 0.3013023986938701,
+    "rare_exact_query_match_0.02": 0.30157188743871643,
+    "rare_exact_query_match_0.03": 0.3016929714561369,
+    "rare_exact_query_match_0.05": 0.30174035126966353,
+    "rare_prefix_query_match_0.02": 0.3012125652087333,
+    "rare_prefix_query_match_0.03": 0.3015327535645712,
+    "rare_prefix_query_match_0.05": 0.3016214491965342
+  },
+  "4": {
+    "current": 0.312857460327447,
+    "rare_exact_query_match_0.02": 0.3134081367997162,
+    "rare_exact_query_match_0.03": 0.3135615919983247,
+    "rare_exact_query_match_0.05": 0.31340971071339824,
+    "rare_prefix_query_match_0.02": 0.3131451989989912,
+    "rare_prefix_query_match_0.03": 0.3132291126817858,
+    "rare_prefix_query_match_0.05": 0.3133877336617213
+  }
+}

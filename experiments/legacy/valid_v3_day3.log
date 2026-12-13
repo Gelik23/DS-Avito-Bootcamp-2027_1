@@ -1,0 +1,17 @@
+day 3 pctr NDCG@10: 0.262061
+Training until validation scores don't improve for 80 rounds
+[100]	valid_0's binary_logloss: 0.0917046
+Early stopping, best iteration is:
+[82]	valid_0's binary_logloss: 0.091646
+day 3 model NDCG@10: 0.282533; blend: 0.276926
+Training until validation scores don't improve for 80 rounds
+[100]	valid_0's ndcg@10: 0.273639
+Early stopping, best iteration is:
+[50]	valid_0's ndcg@10: 0.276744
+day 3 rank mixtures: {'0.25': 0.28224068217705683, '0.5': 0.282234634217532, '0.75': 0.27936243402478095}
+Training until validation scores don't improve for 80 rounds
+[100]	valid_0's binary_logloss: 0.0886378
+Early stopping, best iteration is:
+[75]	valid_0's binary_logloss: 0.0885902
+day 3 three-way NDCG@10: 0.282963
+feature importance [('location_id', np.float64(128665.00992202759)), ('search_size', np.float64(73708.22326278687)), ('pctr', np.float64(30862.079357147217)), ('category', np.float64(30240.82776069641)), ('pctr_rank_pct', np.float64(27377.15773010254)), ('pctr_over_median', np.float64(21412.503791809082)), ('user_known', np.float64(15429.844799041748)), ('char3_title_coverage', np.float64(11535.833145141602)), ('user_item_hours_since_view', np.float64(8067.618633270264)), ('price_vs_user_logcat_median_7d', np.float64(5536.136896133423)), ('title_coverage', np.float64(3491.1225967407227)), ('pctr_group_max', np.float64(3254.9316997528076)), ('user_views_7d', np.float64(3206.6628952026367)), ('query_len', np.float64(3002.831983566284)), ('user_item_views_7d', np.float64(2642.150276184082)), ('item_age_days_group_median', np.float64(2611.094398498535)), ('price_group_max', np.float64(2501.6414756774902)), ('pctr_group_median', np.float64(1608.5954151153564)), ('user_logcat_view_share_7d', np.float64(1470.245491027832)), ('user_logcat_median_view_price_7d', np.float64(1453.382703781128))]
