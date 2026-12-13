@@ -24,7 +24,7 @@
 | LightGBM `rank_xendcg` | 0.28776 | 0.29234 |
 | CatBoost `YetiRank` | 0.28657 | 0.29313 |
 
-`pctr` пересчитан по исходному train. Остальные числа сверены с [логами ранних моделей](experiments/legacy/valid_v3_day3.log), [логом дня 4](experiments/legacy/valid_v3_day4.log), [результатами `rank_xendcg`](experiments/legacy/outputs/xendcg_metrics_day3.json), [результатами дня 4](experiments/legacy/outputs/xendcg_metrics_day4.json) и [результатами CatBoost](experiments/legacy/outputs/listwise/metrics.json).
+NDCG@10 для исходного `pctr` посчитан по данным train. Результаты моделей взяты из сохраненных логов и файлов метрик. Их можно посмотреть в логах [дня 3](experiments/legacy/valid_v3_day3.log) и [дня 4](experiments/legacy/valid_v3_day4.log), в результатах `rank_xendcg` за [день 3](experiments/legacy/outputs/xendcg_metrics_day3.json) и [день 4](experiments/legacy/outputs/xendcg_metrics_day4.json), а также в [результатах CatBoost](experiments/legacy/outputs/listwise/metrics.json).
 
 ## Финальная модель
 
